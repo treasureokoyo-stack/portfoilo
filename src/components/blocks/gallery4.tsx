@@ -1,12 +1,7 @@
 "use client";
 
 import { ArrowRight } from "lucide-react";
-import {
-  Carousel,
-  type CarouselApi,
-  CarouselContent,
-  CarouselItem,
-} from "@/components/ui/carousel";
+import { Carousel, CarouselContent, CarouselItem } from "@/components/ui/carousel";
 
 export interface Gallery4Item {
   id: string;
